@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=f5a025ef7849b83c83f62b067da6bc6038c36617d3935ebef2844468329cf0e2 -->
+<!-- phil-dev source-sha256=caaad672e4b262cd3396ef7d52183ef1c769d91ddc6c84942c6ef2829e1c5b15 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -8,7 +8,14 @@ Tous les changements notables de `phil/qr-code-bundle` sont consignés dans ce f
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/), et les versions suivent le
 [versionnage sémantique](https://semver.org/).
 
-## Non publié
+## 0.1.3-alpha - 2026-12-11
+
+### Sécurité
+
+- Exige Symfony UX 3.9 (`symfony/ux-twig-component`), pour son durcissement des requêtes auxquelles les composants
+  répondent ; les versions antérieures ne sont plus acceptées.
+
+## 0.1.2-alpha - 2026-12-08
 
 ### Sécurité
 
