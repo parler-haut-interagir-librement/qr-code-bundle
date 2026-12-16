@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=caaad672e4b262cd3396ef7d52183ef1c769d91ddc6c84942c6ef2829e1c5b15 -->
+<!-- phil-dev source-sha256=685b4985dd8b55cac5fc062fb11e16eb46e9b4452f7a90103090a7a9cfb93af1 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,6 +7,19 @@ Tous les changements notables de `phil/qr-code-bundle` sont consignés dans ce f
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/), et les versions suivent le
 [versionnage sémantique](https://semver.org/).
+
+## 0.1.4-alpha - 2026-12-16
+
+### Sécurité
+
+- Exige `symfony/http-foundation`, `symfony/http-kernel` et `symfony/routing` en 8.2.2 : les versions de sécurité de
+  Symfony du 2026-12-16 corrigent les avis sur les versions antérieures, qui ne sont plus acceptées. Les avis corrigés :
+  `symfony/http-foundation` `CVE-2026-149603` (élevé), `CVE-2026-149628` (élevé), `CVE-2026-151726` (élevé),
+  `CVE-2026-149601`, `CVE-2026-149602`, `CVE-2026-149622`, `CVE-2026-151222` et `CVE-2026-150267` ;
+  `symfony/http-kernel` `CVE-2026-149617` (élevé), `CVE-2026-149618`, `CVE-2026-149623`, `CVE-2026-149630`,
+  `CVE-2026-149636`, `CVE-2026-149646`, `CVE-2026-150097` et `CVE-2026-151743` ; `symfony/routing` `CVE-2026-149619`,
+  `CVE-2026-149620` et `CVE-2026-149621`.
+- Exige `phil/qr-code` 0.1.3-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus acceptées.
 
 ## 0.1.3-alpha - 2026-12-11
 
