@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=026e2686c837a09db5cb3fb54b0f022e5d8e16c375734b9cefee17f5f96b61b7 -->
+<!-- phil-dev source-sha256=57d801b86962464f9e139efbb43e232b24599eff54828240f37550b5f1913e3a -->
 # phil/qr-code-bundle
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/qr-code-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/qr-code-bundle)
 
 **Des codes QR dans une application Symfony : dans Twig, dans un composant accessible, à une adresse mise en cache,
 dans les documents UJO et dans les documents PDF.**
@@ -63,7 +65,7 @@ phil_qr_code:
 
 ## Prérequis
 
-PHP 8.5 ou plus récent avec `ext-sodium`, Symfony 8.2 ou plus récent, Twig 3.21 ou plus récent, et `phil/qr-code`.
+PHP 8.5 ou plus récent avec `ext-sodium`, Symfony 8.2.2 ou plus récent, Twig 3.32.1 ou plus récent, et `phil/qr-code`.
 Trois intégrations sont facultatives, suggérées plutôt qu'exigées, et enregistrées seulement quand leur paquet est
 installé : Symfony UX Twig Component pour le composant, phil/svg-blocks (ou phil/svg-blocks-bundle) pour les blocs
 `qrCode` des documents UJO, et phil/paged-media pour les codes QR dans les documents PDF. Le bundle s'installe et
