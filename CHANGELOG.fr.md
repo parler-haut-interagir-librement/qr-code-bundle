@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=2c7985d56f616179cdf0b16c35347ebedfd5aa88e7bfcf3598a21eed703565be -->
+<!-- phil-dev source-sha256=b82d271649e1b99ad01281fbdbdde220d54ff0e70bf778a5034cfc3a7264cd7e -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,6 +7,13 @@ Tous les changements notables de `phil/qr-code-bundle` sont consignés dans ce f
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/), et les versions suivent le
 [versionnage sémantique](https://semver.org/).
+
+## 0.1.6-alpha - 2026-12-26
+
+### Sécurité
+
+- Refuse `phil/svg-blocks` et `phil/svg-blocks-bundle` avant la 0.1.5-alpha, leur dernière version de sécurité, quand
+  ils sont installés ; les versions antérieures ne sont plus acceptées.
 
 ## 0.1.5-alpha - 2026-12-22
 
