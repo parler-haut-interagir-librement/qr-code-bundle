@@ -7,6 +7,13 @@ All notable changes to `phil/qr-code-bundle` will be documented in this file.
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles, and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## 0.1.7-alpha - 2026-12-29
+
+### Security
+
+- Refuses `phil/svg-blocks-bundle` before 0.1.6-alpha, its latest security release, when installed; earlier versions
+  are no longer accepted.
+
 ## 0.1.6-alpha - 2026-12-26
 
 ### Security
